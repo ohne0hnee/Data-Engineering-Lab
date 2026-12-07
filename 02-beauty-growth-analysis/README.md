@@ -57,6 +57,25 @@ Kaggle CSV → Volume (raw) → Bronze → Silver → Gold → Power BI
 
 <br>
 
+## 📥 Bronze 적재 결과
+
+<sub>2019년 10~11월 · 총 8,738,120건</sub>
+
+| <sub>event_type</sub> | <sub>건수</sub> | <sub>비율</sub> |
+|:--|--:|:--|
+| <sub>`view`</sub> | <sub>3,938,296</sub> | <sub>-</sub> |
+| <sub>`cart`</sub> | <sub>2,544,192</sub> | <sub>조회 대비 64.6%</sub> |
+| <sub>`remove_from_cart`</sub> | <sub>1,687,591</sub> | <sub>장바구니 담기 대비 66.3%</sub> |
+| <sub>`purchase`</sub> | <sub>568,041</sub> | <sub>장바구니 담기 대비 22.3%</sub> |
+
+**초기 가설**
+<br><sub>장바구니에 담은 뒤 구매로 이어지는 비율이 22.3%로 낮고, 담았다 빼는 비율이 66.3%로 높다 → 장바구니 → 구매 구간이 주요 이탈 지점일 가능성</sub>
+
+**한계와 다음 확인 사항**
+<br><sub>위 수치는 이벤트 건수 기준이라, 한 사용자가 같은 상품을 여러 번 조회하면 중복으로 집계된다. Silver · Gold 단계에서 사용자 · 세션 단위로 다시 집계해 가설을 검증한다.</sub>
+
+<br>
+
 ## 🔄 진행 기록
 
 - [x] 스키마 · 볼륨 생성, Bronze 적재
